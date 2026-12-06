@@ -13,8 +13,12 @@ Scena procedurale realizzata in Blender 5.3 con Geometry Nodes, materiali proced
 
 ## Ispirazione
 
-Questa scena è una ricostruzione a scopo di studio, ispirata all'opera di [nome artista](link-opera).
-L'obiettivo era capire come ottenere quell'atmosfera (cubi, nebbia volumetrica, luci al neon) con strumenti procedurali in Blender.
+Questa scena è una ricostruzione a scopo di studio, ispirata a un'illustrazione di **Rutger van de Steeg**, environment concept artist.
+
+- ArtStation: [artstation.com/rutgervds](https://www.artstation.com/rutgervds)
+- Instagram: [@rvtgrr](https://www.instagram.com/rvtgrr/)
+
+L'opera originale e lo stile appartengono all'autore. Questo progetto è stato realizzato per capire come ottenere quell'atmosfera (cubi, nebbia volumetrica, luci al neon) con strumenti procedurali in Blender.
 
 ---
 
